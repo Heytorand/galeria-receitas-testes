@@ -1,4 +1,4 @@
-import { Receita } from "../entities/Receita"; // Certifique-se de ajustar o caminho da classe Receita caso necessário
+import { Receita } from "../Receita";// Certifique-se de ajustar o caminho da classe Receita caso necessário
 
 describe("Receita", () => {
   // a) Criar receita com dados corretos
